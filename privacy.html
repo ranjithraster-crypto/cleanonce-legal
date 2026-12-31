@@ -5,26 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CleanOnce — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #0f172a; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #0f172a; }
     h1, h2 { color: #0d9488; }
     .badge { display: inline-block; background: #ccfbf1; color: #115e59; padding: 4px 12px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; }
+    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
   </style>
 </head>
 <body>
-  <span class="badge">100% On-Device • Zero Servers</span>
+  <span class="badge">100% On-Device • Zero Servers • Zero Tracking</span>
   <h1>CleanOnce Privacy Policy</h1>
   <p><strong>Effective Date:</strong> December 28, 2026</p>
-  <p>CleanOnce is engineered from the ground up as a 100% offline, on-device media storage optimizer. We operate no cloud servers, collect no personal data, and integrate no third-party advertising or analytics SDKs.</p>
+  <p>CleanOnce is engineered from the ground up as a 100% offline, on-device photo and video storage optimizer. We operate no cloud servers, collect no personal data, require no account or login, and integrate no third-party advertising, analytics, or crash-tracking SDKs.</p>
+
   <h2>1. Photos, Videos, and Metadata</h2>
-  <p>All photo scanning, duplicate/similar clustering, blur detection, video compression, and EXIF metadata scrubbing occur strictly inside your device's local processor and memory. Your media files and metadata never leave your device.</p>
+  <p>All photo scanning, duplicate and burst clustering, blur and darkness detection, hardware video compression, swipe triage, and EXIF/GPS metadata scrubbing execute strictly inside your device's local processor and memory. Your media files, location coordinates, and camera metadata never leave your device and are never uploaded or shared with us or any third party.</p>
+
   <h2>2. Non-Destructive Deletion</h2>
-  <p>CleanOnce never silently erases media permanently. Confirmed items are routed through Apple's PhotoKit <em>Recently Deleted</em> album (iOS) or Android's <em>MediaStore Trash</em> (Android 11+), giving you a 30-day OS recovery window.</p>
-  <h2>3. Purchases & Subscriptions</h2>
-  <p>Subscriptions and purchase restoration are processed exclusively by Apple (App Store / StoreKit 2) or Google (Google Play Billing). CleanOnce does not receive or store payment card numbers, billing addresses, or personal identities.</p>
-  <h2>4. Local Cache & Notifications</h2>
-  <p>CleanOnce maintains a local SQLite index of anonymous asset fingerprints solely on your device to speed up repeat scans. Optional cleanup reminders are scheduled locally via your operating system and involve no push notification servers.</p>
-  <h2>5. Contact</h2>
-  <p>For privacy inquiries or support, contact: <a href="mailto:ranjithraster@gmail.com">ranjithraster@gmail.com</a></p>
-  <p><a href="./">CleanOnce Support</a> · <a href="./terms.html">Terms of Use</a></p>
+  <p>CleanOnce never silently erases media permanently. Confirmed removals are routed strictly through Apple's PhotoKit <em>Recently Deleted</em> album (iOS/iPadOS) or Android's <em>MediaStore Trash</em> (Android 11+), giving you a 30-day operating-system recovery window.</p>
+
+  <h2>3. Purchases &amp; Subscriptions</h2>
+  <p>Optional CleanOnce Pro subscriptions and purchase restorations are processed directly and exclusively by Apple (App Store / StoreKit 2) or Google (Google Play Billing). CleanOnce does not receive, access, or store payment card numbers, billing addresses, Apple IDs, Google accounts, or personal identities. Please consult Apple's Privacy Policy or Google's Privacy Policy regarding how they process store transactions.</p>
+
+  <h2>4. Local Storage, Retention &amp; Data Deletion</h2>
+  <p>CleanOnce stores a local SQLite index of anonymous asset fingerprints, your swipe progress, and lifetime reclaimed storage totals strictly on your device (with regenerable scan caches excluded from iCloud backup on iOS and Android Auto Backup disabled). Because we collect no server-side data, you have complete control at all times:</p>
+  <ul>
+    <li>Clear cached scan fingerprints anytime via <strong>Settings &rarr; Reset Local Scan Cache</strong>.</li>
+    <li>Permanently delete all local CleanOnce databases and preferences by uninstalling the app from your device.</li>
+  </ul>
+  <p>Optional weekly cleanup reminders are scheduled locally via your operating system and involve zero push notification servers.</p>
+
+  <h2>5. Children's Privacy (COPPA &amp; GDPR-K)</h2>
+  <p>Because CleanOnce operates strictly on-device and collects no personal data from any user, we do not knowingly collect, process, or store personal information from children under 13 (or under 16 in the EEA/UK).</p>
+
+  <h2>6. Global Privacy Rights (GDPR, UK GDPR, CCPA/CPRA, India DPDP)</h2>
+  <p>CleanOnce does not collect, sell, share, or transfer personal data across borders. If you have any privacy inquiry or grievance under GDPR, UK GDPR, CCPA/CPRA, or India's Digital Personal Data Protection (DPDP) Act, you may contact the developer directly using the details below.</p>
+
+  <div class="card">
+    <strong>Developer / Data Controller &amp; Support Contact</strong><br>
+    CleanOnce (Independent Developer)<br>
+    Email &amp; Privacy / DPDP Grievance Contact: <a href="mailto:ranjithraster@gmail.com">ranjithraster@gmail.com</a>
+  </div>
+
+  <p><a href="./">CleanOnce Support</a> &middot; <a href="./terms.html">Terms of Use</a></p>
 </body>
 </html>
